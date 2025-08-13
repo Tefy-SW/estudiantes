@@ -70,6 +70,7 @@ function App() {
       Swal.fire({
         title: "¿Estás seguro?",
         text: "No podrás revertirlo",
+        html: "<p>El empleado <strong>"+ nombre + " </strong> será eliminado</p>",
         icon: "warning",
         showCancelButton: true,
         confirmButtonColor: "#3085d6",
@@ -119,11 +120,7 @@ function App() {
   };
 
   const cerrarTabla = () => setMostrarTabla(false);
-  // const cerrarTarjeta = (index) => {
-  //   const nuevas = [...tarjetasVisibles];
-  //   nuevas[index] = false;
-  //   setTarjetasVisibles(nuevas);
-  // };
+  
 
   return (
     <div className="container mt-5">
